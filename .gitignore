@@ -1,0 +1,14 @@
+# Paquetes para presentar el proyecto (se regeneran desde docs/)
+*.zip
+
+# Material de trabajo: hoja manuscrita y fotos sueltas
+WhatsApp Image*
+
+# Notas internas y configuracion de Claude Code (quedan solo en la PC)
+CLAUDE.md
+.claude/
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store

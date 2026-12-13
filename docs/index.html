@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KAIZEN AI Argentina</title>
+  <meta name="description" content="Grupo multidisciplinario de profesores: investigación, desarrollo y formación en inteligencia artificial.">
+  <link rel="icon" href="img/logo-icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra-interior">
+      <a class="marca" href="#inicio">
+        <img src="img/logo-horizontal-fondo-oscuro.svg" alt="KAIZEN AI Argentina" width="180" height="52">
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" aria-label="Secciones">
+        <a href="#quienes">Quiénes somos</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#desarrollos">Desarrollos de IA</a>
+        <a href="#investigacion">Investigación</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#charlas">Charlas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="portada">
+      <div class="contenedor portada-interior">
+        <div>
+          <h1>KAIZEN AI Argentina</h1>
+          <p class="lema" data-texto="lema"></p>
+          <p class="presentacion" data-texto="presentacion"></p>
+          <p class="acciones">
+            <a class="boton" href="#desarrollos">Ver desarrollos</a>
+            <a class="boton boton-borde" href="#contacto">Contactarnos</a>
+          </p>
+        </div>
+        <img class="portada-logo" src="img/logo-animado.svg" alt="Logo de KAIZEN AI Argentina" width="440" height="460">
+      </div>
+    </section>
+
+    <section id="quienes" class="seccion">
+      <div class="contenedor">
+        <h2>Quiénes somos</h2>
+        <div id="lista-quienes" class="texto"></div>
+        <ol id="lista-pilares" class="pilares"></ol>
+      </div>
+    </section>
+
+    <section id="equipo" class="seccion alterna">
+      <div class="contenedor">
+        <h2>Equipo</h2>
+        <ul id="lista-equipo" class="areas"></ul>
+      </div>
+    </section>
+
+    <section id="desarrollos" class="seccion">
+      <div class="contenedor">
+        <h2>Desarrollos de IA</h2>
+        <ul id="lista-desarrollos" class="grilla grilla-ancha"></ul>
+      </div>
+    </section>
+
+    <section id="investigacion" class="seccion alterna">
+      <div class="contenedor">
+        <h2>Trabajos de investigación</h2>
+        <ul id="lista-investigacion" class="renglones"></ul>
+      </div>
+    </section>
+
+    <section id="cursos" class="seccion">
+      <div class="contenedor">
+        <h2>Cursos y capacitaciones</h2>
+        <ul id="lista-cursos" class="grilla grilla-ancha"></ul>
+      </div>
+    </section>
+
+    <section id="charlas" class="seccion alterna">
+      <div class="contenedor">
+        <h2>Charlas</h2>
+        <ul id="lista-charlas" class="grilla grilla-ancha"></ul>
+      </div>
+    </section>
+
+    <section id="logos" class="logos" aria-label="Instituciones" hidden>
+      <ul id="lista-logos" class="contenedor"></ul>
+    </section>
+
+    <section id="contacto" class="seccion contacto">
+      <div class="contenedor">
+        <h2>Contacto</h2>
+        <p class="texto" data-texto="contacto.texto"></p>
+        <ul id="lista-contacto"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      Desarrollado por el Grupo de Investigaciones Informáticas KAIZEN Argentina 2026.
+    </div>
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/sitio.js"></script>
+</body>
+</html>
