@@ -161,7 +161,7 @@ const DATOS = {
   // Dejar "" lo que no se use: no se muestra.
   contacto: {
     texto: "¿Tiene una propuesta, quiere sumarse o consultar por una capacitación? Escríbanos.",
-    email: "tecnologica.kaizen@gmail.com",
+    email: "contacto@tecnologiakaizen.net.ar",
     whatsapp: "",   // solo números con código de país, ej: "5493880000000"
     linkedin: "",   // dirección completa, con https://
     instagram: "",
