@@ -51,7 +51,16 @@ const DATOS = {
       area: "Informática",
       integrantes: [
         { nombre: "Hernán Ghirardi", resumen: "[Breve reseña]", foto: "", cv: "" },
-        { nombre: "Diego Unchalo", resumen: "[Breve reseña]", foto: "", cv: "" },
+        {
+          nombre: "Diego Unchalo",
+          resumen:
+            "Técnico informático, con más de 30 años de experiencia en desarrollo de sistemas, redes y soporte. " +
+            "Desarrolló sistemas de gestión para empresas, instituciones y el ámbito judicial. " +
+            "Es docente invitado en el curso de posgrado en Informática Forense de la U.N.L.P. " +
+            "y asesora en la aplicación de inteligencia artificial en distintos rubros.",
+          foto: "",
+          cv: "cv/diego-unchalo.pdf",
+        },
         { nombre: "Felipe Unchalo", resumen: "[Breve reseña]", foto: "", cv: "" },
         { nombre: "Daniel Ghirardi", resumen: "[Breve reseña]", foto: "", cv: "" },
       ],
