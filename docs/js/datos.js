@@ -109,6 +109,7 @@ const DATOS = {
       texto:
         "A cargo de Hernán Ghirardi y Diego Unchalo. Clases en vivo por Meet, los martes, con IA local " +
         "y código abierto. Carga horaria: 20 horas reloj.",
+      imagenes: ["img/taller-anonimizacion.webp"],
       inscripcion: "https://redborder.com.ar/producto/taller-proteccion-frente-a-la-ia-anonimizacion/",
       classroom: "",
     },
