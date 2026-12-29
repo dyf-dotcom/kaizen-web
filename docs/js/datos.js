@@ -101,7 +101,17 @@ const DATOS = {
   ],
 
   // Cursos y capacitaciones. classroom: enlace a la clase de Google Classroom
+  // inscripcion: enlace a la página para anotarse (si está, se muestra en lugar de Classroom)
   cursos: [
+    {
+      titulo: "Taller: Anonimización de causas judiciales",
+      detalle: "Redborder Campus · Cohorte 2027 · Del 23 de febrero al 23 de marzo de 2027",
+      texto:
+        "A cargo de Hernán Ghirardi y Diego Unchalo. Clases en vivo por Meet, los martes, con IA local " +
+        "y código abierto. Carga horaria: 20 horas reloj.",
+      inscripcion: "https://redborder.com.ar/producto/taller-proteccion-frente-a-la-ia-anonimizacion/",
+      classroom: "",
+    },
     {
       titulo: "Ciencia y Justicia: Criminología, Pensamiento Científico y Argumentación Jurídica. Informática Forense",
       detalle: "Curso de posgrado · Universidad Nacional de La Plata (U.N.L.P.)",
@@ -166,6 +176,20 @@ const DATOS = {
   // Con la lista vacía no se muestra nada. Ejemplo:
   //   { nombre: "Nombre de la institución", imagen: "img/logo-institucion.png", enlace: "https://..." },
   logos: [],
+
+  // Campañas que el grupo difunde. La imagen y el botón llevan al enlace.
+  // Con la lista vacía no se muestra nada.
+  campanas: [
+    {
+      titulo: "Adopten niños grandes",
+      texto:
+        "El amor no tiene edad. En el sitio oficial del Estado argentino se pueden conocer las " +
+        "convocatorias públicas que buscan familia para niñas, niños y adolescentes.",
+      imagen: "img/adopcion.jpg",
+      enlace: "https://www.argentina.gob.ar/justicia/adopcion/buscamosfamilia",
+      boton: "Conocer las convocatorias",
+    },
+  ],
 
   // Dejar "" lo que no se use: no se muestra.
   contacto: {

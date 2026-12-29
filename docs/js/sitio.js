@@ -191,7 +191,8 @@ publicar("lista-desarrollos", DATOS.desarrollos, (d) =>
   conImagen(tarjeta(d.titulo, d.estado, d.texto, d.enlace, "Más información"),
     d.imagen, "Captura de pantalla: " + d.titulo));
 publicar("lista-cursos", DATOS.cursos, (c) => {
-  const li = tarjeta(c.titulo, c.detalle, c.texto, c.classroom, "Ir a Classroom");
+  const li = tarjeta(c.titulo, c.detalle, c.texto, c.inscripcion || c.classroom,
+    c.inscripcion ? "Información e inscripción" : "Ir a Classroom");
   if (c.presentaciones) return conPresentaciones(li, c.presentaciones);
   return conImagen(li, c.imagenes, "Imagen de " + c.titulo);
 });
@@ -219,6 +220,22 @@ llenar("lista-logos", DATOS.logos, (l) => {
   return li;
 });
 document.getElementById("logos").hidden = DATOS.logos.length === 0;
+
+llenar("lista-campanas", DATOS.campanas, (x) => {
+  const li = crear("li", "", "campana");
+  const img = crear("img");
+  img.src = x.imagen;
+  img.alt = x.titulo;
+  const conLogo = enlace("", x.enlace);
+  conLogo.append(img);
+  const info = crear("div");
+  const boton = enlace(x.boton, x.enlace);
+  boton.className = "boton";
+  info.append(crear("h2", x.titulo), crear("p", x.texto), boton);
+  li.append(conLogo, info);
+  return li;
+});
+document.getElementById("campanas").hidden = DATOS.campanas.length === 0;
 
 const c = DATOS.contacto;
 const medios = [
