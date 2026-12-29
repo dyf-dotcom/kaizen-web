@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="48 20 344 300" width="344" height="300" role="img" aria-label="KAIZEN AI Argentina"><style>
+@media (prefers-reduced-motion: no-preference) {
+  .disco { transform-box: fill-box; transform-origin: center; animation: disco .55s cubic-bezier(.3,1.5,.6,1) both; }
+  .rayo { animation: encender .35s ease-out both, latido 3.2s ease-in-out infinite; }
+  .revelar { transform-box: fill-box; transform-origin: left center; animation: avanzar .85s cubic-bezier(.45,0,.25,1) .9s both; }
+  .nombre { animation: subir .55s ease-out 1.55s both; }
+  .pais { animation: subir .55s ease-out 1.75s both; }
+}
+@keyframes disco { from { opacity: 0; transform: scale(.3); } to { opacity: 1; transform: scale(1); } }
+@keyframes encender { from { opacity: 0; } to { opacity: 1; } }
+@keyframes latido { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
+@keyframes avanzar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes subir { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+</style><clipPath id="avance"><rect class="revelar" x="28" y="36" width="350" height="290"/></clipPath><g transform="translate(20 22)"><g stroke="#e5ad45" stroke-width="14" stroke-linecap="round"><line class="rayo" style="animation-delay:0.35s,2.60s" x1="95.0" y1="135.0" x2="51.0" y2="135.0"/><line class="rayo" style="animation-delay:0.44s,2.72s" x1="101.1" y1="104.4" x2="60.4" y2="87.5"/><line class="rayo" style="animation-delay:0.53s,2.84s" x1="118.4" y1="78.4" x2="87.3" y2="47.3"/><line class="rayo" style="animation-delay:0.62s,2.96s" x1="144.4" y1="61.1" x2="127.5" y2="20.4"/><line class="rayo" style="animation-delay:0.71s,3.08s" x1="175.0" y1="55.0" x2="175.0" y2="11.0"/><line class="rayo" style="animation-delay:0.80s,3.20s" x1="205.6" y1="61.1" x2="222.5" y2="20.4"/><line class="rayo" style="animation-delay:0.89s,3.32s" x1="231.6" y1="78.4" x2="262.7" y2="47.3"/></g><g class="disco"><circle cx="175" cy="135" r="58" fill="#2496ad"/><path d="M149 156L166 114L183 156M156 142H176M201 114V156" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g><g clip-path="url(#avance)"><path d="M40 192C70 300 205 308 335 121L354 134L360 52L286 86L305 99C220 222 112 258 40 192Z" fill="#2496ad" stroke="#12294f" stroke-width="7" stroke-linejoin="round" paint-order="stroke"/></g></g></svg>

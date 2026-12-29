@@ -6,6 +6,9 @@
   <title>KAIZEN AI Argentina</title>
   <meta name="description" content="Grupo multidisciplinario de profesores: investigación, desarrollo y formación en inteligencia artificial.">
   <link rel="icon" href="img/logo-icono.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&family=Source+Sans+3:wght@400;600&display=swap">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
@@ -31,22 +34,23 @@
     <section id="inicio" class="portada">
       <div class="contenedor portada-interior">
         <div>
-          <h1>KAIZEN AI Argentina</h1>
-          <p class="lema" data-texto="lema"></p>
+          <h1 data-texto="lema"></h1>
           <p class="presentacion" data-texto="presentacion"></p>
           <p class="acciones">
             <a class="boton" href="#desarrollos">Ver desarrollos</a>
             <a class="boton boton-borde" href="#contacto">Contactarnos</a>
           </p>
         </div>
-        <img class="portada-logo" src="img/logo-animado.svg" alt="Logo de KAIZEN AI Argentina" width="440" height="460">
+        <img class="portada-logo" src="img/logo-simbolo-animado.svg" alt="" width="344" height="300">
       </div>
     </section>
 
     <section id="quienes" class="seccion">
       <div class="contenedor">
-        <h2>Quiénes somos</h2>
-        <div id="lista-quienes" class="texto"></div>
+        <div class="lateral">
+          <h2>Quiénes somos</h2>
+          <div id="lista-quienes" class="texto"></div>
+        </div>
         <ol id="lista-pilares" class="pilares"></ol>
       </div>
     </section>
@@ -66,7 +70,7 @@
     </section>
 
     <section id="investigacion" class="seccion alterna">
-      <div class="contenedor">
+      <div class="contenedor lateral">
         <h2>Trabajos de investigación</h2>
         <ul id="lista-investigacion" class="renglones"></ul>
       </div>
@@ -80,7 +84,7 @@
     </section>
 
     <section id="charlas" class="seccion alterna">
-      <div class="contenedor">
+      <div class="contenedor lateral">
         <h2>Charlas</h2>
         <ul id="lista-charlas" class="grilla grilla-ancha"></ul>
       </div>

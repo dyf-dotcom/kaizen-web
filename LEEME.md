@@ -23,9 +23,9 @@ Una sección sin nada completo muestra "Próximamente".
 - Charlas: pegar el enlace del video en `youtube`.
 - Logos de instituciones: solo con autorización escrita. Copiar la imagen a `docs/img/` y agregarla en `logos`.
 - Respetar mayúsculas y minúsculas en los nombres de archivo: en el hosting importan.
-- Logo: el sitio usa `logo-horizontal-fondo-oscuro.svg` (barra), `logo-animado.svg` (portada)
+- Logo: el sitio usa `logo-horizontal-fondo-oscuro.svg` (barra), `logo-simbolo-animado.svg` (portada)
   y `logo-icono.svg` (pestaña), en `docs/img/`. El resto de las versiones está en `propuestas-logo/`.
-  La animación está dentro de `logo-animado.svg` (bloque `<style>`); para quitarla, usar `logo-vertical.svg`.
+  La animación está dentro de `logo-simbolo-animado.svg` (bloque `<style>`); para quitarla, borrar ese bloque.
 
 ## Publicar gratis
 

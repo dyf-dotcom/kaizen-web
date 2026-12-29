@@ -27,7 +27,7 @@ const DATOS = {
 
   // Equipo por áreas.
   //   foto: "" muestra las iniciales; para una foto, ej. "img/ariel.jpg"
-  //   cv:   "" muestra "CV próximamente"; para publicarlo, ej. "cv/ariel.pdf"
+  //   cv:   "" no muestra nada; para publicarlo, ej. "cv/ariel.pdf"
   equipo: [
     {
       area: "Derecho",

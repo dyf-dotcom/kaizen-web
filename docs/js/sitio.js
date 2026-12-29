@@ -31,7 +31,11 @@ function real(texto) {
 function publicar(id, items, dibujar) {
   const completos = items.filter((x) => real(x.titulo) && (x.texto === undefined || real(x.texto)));
   if (completos.length) llenar(id, completos, dibujar);
-  else document.getElementById(id).append(crear("li", "Próximamente", "proximamente"));
+  else {
+    const lista = document.getElementById(id);
+    lista.append(crear("li", "Próximamente", "proximamente"));
+    lista.closest("section").classList.add("vacia");
+  }
 }
 
 function iniciales(nombre) {
@@ -52,7 +56,7 @@ llenar("lista-pilares", DATOS.pilares, (p) => {
 });
 
 function persona(m) {
-  const li = crear("li", "", "tarjeta persona");
+  const li = crear("li", "", "persona");
   let retrato;
   if (m.foto) {
     retrato = crear("img", "", "retrato");
@@ -62,15 +66,17 @@ function persona(m) {
     retrato = crear("div", iniciales(m.nombre), "retrato");
     retrato.setAttribute("aria-hidden", "true");
   }
-  li.append(retrato, crear("h4", m.nombre));
-  if (real(m.resumen)) li.append(crear("p", m.resumen));
-  li.append(m.cv ? enlace("Ver CV", m.cv) : crear("span", "CV próximamente", "pendiente"));
+  const info = crear("div");
+  info.append(crear("h4", m.nombre));
+  if (real(m.resumen)) info.append(crear("p", m.resumen));
+  if (m.cv) info.append(enlace("Ver CV", m.cv));
+  li.append(retrato, info);
   return li;
 }
 
 llenar("lista-equipo", DATOS.equipo, (a) => {
-  const li = crear("li", "", a.integrantes.length > 1 ? "area area-amplia" : "area");
-  const lista = crear("ul", "", "grilla");
+  const li = crear("li", "", "area");
+  const lista = crear("ul", "", "personas");
   lista.append(...a.integrantes.map(persona));
   li.append(crear("h3", a.area), lista);
   return li;
